@@ -1,49 +1,190 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>README</title>
-  
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.5.0/github-markdown.min.css">
-  
-  <style>
-    body {
-      background-color: #0d1117;
-      color: #c9d1d9;
-    }
-    .markdown-body {
-      box-sizing: border-box;
-      min-width: 200px;
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 45px;
-      background-color: transparent;
-      color: #c9d1d9;
-    }
-  </style>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christopher</title>
+    <meta
+      name="description"
+      content="Site pessoal e portfólio de Christopher Rodrigues Gouveia"
+    >
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="./style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-links">
+        <a href="#sobre" id="link-sobre">Sobre</a>
+        <a href="#tecnologias" id="link-tecnologias">Tecnologias</a>
+        <a href="#social" id="link-social">Redes Sociais</a>
+      </div>
+    </nav>
 
-  <main class="markdown-body" id="content"></main>
+    <header id="hero">
+      <div class="hero-content">
+        <h1>Olá, sou o <span class="highlight">Christopher</span></h1>
+        <p class="subtitle">Desenvolvedor Web</p>
+        <div class="hero-actions">
+          <a href="#sobre" class="btn btn-primary" id="btn-hero-sobre"
+            >Conhecer Trajetória</a
+          >
+          <a href="#social" class="btn btn-secondary" id="btn-hero-social"
+            >Contato</a
+          >
+        </div>
+      </div>
+    </header>
 
-  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-  
-  <script>
-    const url = `https://raw.githubusercontent.com/christophergouveia/christophergouveia/refs/heads/main/README.md`;
+    <main>
+      <section id="sobre">
+        <div class="section-header">
+          <h2>Apresentação</h2>
+          <span class="divider"></span>
+        </div>
+        <div class="sobre-layout">
+          <div class="sobre-text">
+            <p>
+              Me chamo <strong>Christopher</strong>, nasci no Paraná.
+              Atualmente, estou cursando o curso superior de
+              <strong>Tecnologia em Sistemas para Internet</strong> na
+              Universidade Tecnológica Federal do Paraná (UTFPR), campus Toledo.
+            </p>
+            <p>
+              Minha paixão por computação começou cedo. Aos 8 anos ganhei meu
+              primeiro computador, um humilde Positivo rodando Windows 8.1.
+              Apesar de não conseguir rodar o Google Chrome, ele foi meu
+              companheiro. Foi jogando <strong>Transformice</strong> que a
+              curiosidade de criar me pegou. O jogo era em Flash Player (hoje
+              reescrito em JS), e isso me motivou a criar um servidor próprio do
+              zero com moedas ilimitadas. Para isso, aprendi a programar em
+              <strong>Lua</strong>. Posteriormente, expandi meus conhecimentos
+              para Python e JavaScript.
+            </p>
+            <p>
+              Além do computador, cresci jogando em consoles marcantes como o
+              PlayStation 2 e o Super Nintendo. Sou apaixonado por jogos de
+              história, ação e puzzles. Algumas das minhas maiores referências
+              são
+              <em
+                >Minecraft, GTA San Andreas, Counter-Strike, Life is Strange,
+                Detroit: Become Human, As Dusk Falls</em
+              >
+              e <em>Road 96</em>.
+            </p>
+            <p>
+              Concluí meu ensino médio técnico em Informática para Internet no
+              Instituto Federal do Paraná (IFPR), campus Assis Chateaubriand, em
+              2024. Lá, dominei a base do desenvolvimento web: HTML, CSS,
+              JavaScript, além de PHP, MySQL, MongoDB, Node.js, React, Angular e
+              WordPress. Aprendi desde Bootstrap 4 até estilização sob medida
+              com CSS puro, SASS e design responsivo com media queries.
+            </p>
+            <p>
+              Como trabalho de conclusão de curso (TCC), desenvolvi o
+              <strong>Talk-Talk</strong>: uma plataforma de chat com tradução em
+              tempo real focada na integração de intercambistas no campus do
+              IFPR. O artigo científico detalhado do projeto pode ser lido
+              <a
+                href="https://docs.google.com/document/d/1MN0T6gMRtLga5Q3dqpNVlCC1wDCOY2fb1qCrXmdhcz4/edit?usp=sharing"
+                target="_blank"
+                class="text-link"
+                >aqui no Google Docs</a
+              >.
+            </p>
+          </div>
+        </div>
+      </section>
 
-    fetch(url)
-      .then(response => {
-        if (!response.ok) throw new Error('Erro de rede');
-        return response.text();
-      })
-      .then(text => {
-        document.getElementById('content').innerHTML = marked.parse(text) + "<p style='text-align: center; margin-top: 20px; font-weight: bold; font-style: italic; '>PS: Ainda estou construindo meu site pessoal, então por enquanto, aqui está meu README.md do GitHub. Obrigado por visitar!</p>";
-      })
-      .catch(error => {
-        document.getElementById('content').innerHTML = '<p>bibi erro 404</p>';
-      });
-  </script>
+      <section id="tecnologias">
+        <div class="section-header">
+          <h2>Tecnologias</h2>
+          <span class="divider"></span>
+        </div>
+        <div class="tecnologias-container">
+          <div class="skills-card">
+            <h3>Tecnologias & Ferramentas</h3>
+            <div class="skills-grid">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3 / SASS</span>
+              <span class="skill-tag">JavaScript / Node.js</span>
+              <span class="skill-tag">React / Angular</span>
+              <span class="skill-tag">PHP / WordPress</span>
+              <span class="skill-tag">MySQL / MongoDB</span>
+              <span class="skill-tag">n8n Automations</span>
+              <span class="skill-tag">Python / Lua</span>
+              <span class="skill-tag">Bootstrap 4</span>
+            </div>
+          </div>
+        </div>
+      </section>
 
-</body>
+      <section id="social">
+        <div class="section-header">
+          <h2>Redes sociais</h2>
+          <span class="divider"></span>
+        </div>
+        <div class="social-grid">
+          <a
+            href="https://github.com/christophergouveia"
+            target="_blank"
+            class="social-card github"
+            id="social-github"
+          >
+            <div class="social-icon">
+              <i class="fa-brands fa-github"></i>
+            </div>
+            <div class="social-info">
+              <h3>GitHub</h3>
+              <p>@christophergouveia</p>
+            </div>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/christopher-gouveia-5995941aa/"
+            target="_blank"
+            class="social-card linkedin"
+            id="social-linkedin"
+          >
+            <div class="social-icon">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <div class="social-info">
+              <h3>LinkedIn</h3>
+              <p>Conectar no LinkedIn</p>
+            </div>
+          </a>
+          <a
+            href="https://www.instagram.com/christopher_gouveia/"
+            target="_blank"
+            class="social-card instagram"
+            id="social-instagram"
+          >
+            <div class="social-icon">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="social-info">
+              <h3>Instagram</h3>
+              <p>@christopher_gouveia</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Christopher Rodrigues Gouveia</p>
+    </footer>
+  </body>
 </html>
