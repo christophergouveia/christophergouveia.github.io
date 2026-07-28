@@ -1,0 +1,114 @@
+@import "reset.css";
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+
+body {
+    height: 100vh;
+    display: grid;
+    background: #0a0a0f;
+    color: #e0e0e0;
+    overflow: hidden;
+}
+
+.blobs {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    filter: blur(80px);
+    opacity: 0.6;
+}
+
+.blob { position: absolute; border-radius: 50%; }
+
+.blob:nth-child(1) {
+    width: 420px; height: 420px;
+    background: radial-gradient(circle, #6366f1, #8b5cf6);
+    top: -80px; left: -60px;
+    animation: float 14s ease-in-out infinite;
+}
+
+.blob:nth-child(2) {
+    width: 350px; height: 350px;
+    background: radial-gradient(circle, #ec4899, #f43f5e);
+    top: 30%; right: -40px;
+    animation: float 18s ease-in-out infinite reverse;
+}
+
+.blob:nth-child(3) {
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, #06b6d4, #3b82f6);
+    bottom: -60px; left: 25%;
+    animation: float 16s ease-in-out infinite 2s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    25% { transform: translate(30px, -40px) scale(1.05); }
+    50% { transform: translate(-20px, 20px) scale(0.95); }
+    75% { transform: translate(15px, 35px) scale(1.02); }
+}
+
+main {
+    position: relative;
+    z-index: 1;
+    margin: auto;
+    align-self: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+h1, h2 {
+    font-family: "Amarante", serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 4rem;
+    background: linear-gradient(135deg, #e0e7ff, #c7d2fe, #a5b4fc, #818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    font-weight: normal;
+    color: #94a3b8;
+    margin-bottom: 2.5rem;
+}
+
+.links {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.4rem;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 999px;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.03);
+    transition: all 0.3s ease;
+}
+
+.links a:hover {
+    border-color: rgba(129, 140, 248, 0.5);
+    color: #e0e7ff;
+    background: rgba(99, 102, 241, 0.08);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.15);
+}
+
+.links a svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
